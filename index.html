@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MERN & JavaScript Quiz App</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen flex items-center justify-center p-4">
+
+  <main class="bg-slate-800 border border-slate-700 w-full max-w-lg rounded-2xl shadow-xl p-6 sm:p-8">
+    <div class="flex items-center justify-between border-b border-slate-700 pb-4 mb-6">
+      <div>
+        <h1 class="text-xl sm:text-2xl font-bold text-indigo-400">MERN Stack Quiz</h1>
+        <p class="text-xs text-slate-400">JavaScript & Web Fundamentals</p>
+      </div>
+      <span id="score-badge" class="bg-indigo-500/20 text-indigo-300 border border-indigo-500/40 px-3 py-1 rounded-full text-sm font-semibold">
+        Score: 0
+      </span>
+    </div>
+
+    <!-- Quiz Screen -->
+    <section id="quiz-screen">
+      <div class="flex justify-between text-xs text-slate-400 mb-2">
+        <span id="question-counter">Question 1 of 8</span>
+        <span id="progress-percent">0%</span>
+      </div>
+
+      <div class="w-full bg-slate-700 h-2 rounded-full mb-6 overflow-hidden">
+        <div id="progress-bar" class="bg-indigo-500 h-full transition-all duration-300" style="width: 0%"></div>
+      </div>
+
+      <h2 id="question-text" class="text-lg font-semibold text-white mb-5 leading-snug"></h2>
+      <div id="options-container" class="space-y-3 mb-6"></div>
+
+      <div class="flex items-center justify-between min-h-[42px]">
+        <p id="feedback-text" class="text-sm font-medium"></p>
+        <button
+          id="next-btn"
+          class="hidden bg-indigo-600 hover:bg-indigo-500 text-white px-5 py-2 rounded-lg font-medium transition cursor-pointer"
+        >
+          Next Question →
+        </button>
+      </div>
+    </section>
+
+    <!-- Result Screen -->
+    <section id="result-screen" class="hidden text-center py-4">
+      <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-indigo-500/20 text-indigo-400 text-2xl font-bold mb-4">
+        ★
+      </div>
+      <h2 class="text-2xl font-bold text-white mb-2">Quiz Completed!</h2>
+      <p id="final-score-text" class="text-slate-300 text-lg mb-2"></p>
+      <p id="performance-msg" class="text-sm text-slate-400 mb-6"></p>
+      <button
+        id="restart-btn"
+        class="bg-indigo-600 hover:bg-indigo-500 text-white px-6 py-2.5 rounded-lg font-semibold transition cursor-pointer"
+      >
+        Restart Quiz
+      </button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
